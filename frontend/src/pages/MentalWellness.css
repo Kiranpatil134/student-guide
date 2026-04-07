@@ -1,0 +1,173 @@
+/* MentalWellness.css */
+.wellness-page {
+  max-width: 1100px;
+  padding-bottom: 5rem;
+}
+
+/* Hero */
+.wellness-hero {
+  padding: 3rem 0 2rem;
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+}
+
+.wellness-hero-text { max-width: 680px; }
+.wellness-hero-text h1 { margin: 0.75rem 0 1rem; }
+
+.wellness-section { margin-bottom: 4rem; }
+
+/* Breathing widget */
+.breathing-widget {
+  text-align: center;
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 2.5rem;
+}
+
+.breath-circle-wrap {
+  display: flex;
+  justify-content: center;
+  margin: 2rem 0;
+}
+
+.breath-circle {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  border: 3px solid var(--c-mid);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transition: all 1s ease;
+  background: rgba(22,56,50,0.3);
+}
+
+.breath-label {
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: var(--c-text-primary);
+  text-align: center;
+  padding: 0 0.5rem;
+}
+
+.breath-count {
+  font-family: 'Poppins', sans-serif;
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--c-light);
+  margin-top: 0.25rem;
+}
+
+/* Tip cards */
+.tip-w-card {
+  text-align: center;
+}
+
+.tip-w-card.study {
+  border-color: rgba(142,182,155,0.1);
+  background: rgba(35,83,71,0.25);
+}
+
+.tw-icon {
+  font-size: 2.5rem;
+  display: block;
+  margin-bottom: 0.75rem;
+}
+
+.tip-w-card h3 { margin-bottom: 0.5rem; font-size: 1rem; }
+.tip-w-card p  { font-size: 0.88rem; }
+
+/* Motivation Card */
+.motivation-card {
+  max-width: 700px;
+  margin: 0 auto;
+  text-align: center;
+  padding: 3rem 2.5rem;
+  position: relative;
+}
+
+.quote-mark {
+  font-family: Georgia, serif;
+  font-size: 6rem;
+  color: rgba(142,182,155,0.15);
+  position: absolute;
+  top: 0.5rem;
+  left: 1.5rem;
+  line-height: 1;
+}
+
+blockquote {
+  font-size: 1.2rem;
+  font-style: italic;
+  color: var(--c-text-primary);
+  line-height: 1.7;
+  margin-bottom: 1rem;
+  position: relative;
+  z-index: 1;
+}
+
+cite {
+  font-size: 0.88rem;
+  color: var(--c-light);
+  font-style: normal;
+  font-weight: 600;
+}
+
+.quote-nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.quote-dots { display: flex; gap: 0.4rem; }
+
+.q-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(142,182,155,0.25);
+  cursor: pointer;
+  transition: var(--transition);
+  padding: 0;
+}
+
+.q-dot.active { background: var(--c-light); transform: scale(1.3); }
+
+/* Self-check */
+.self-check { max-width: 700px; }
+.self-check h2 { margin-bottom: 0.5rem; }
+
+.check-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 0.85rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid rgba(142,182,155,0.1);
+  margin-bottom: 0.6rem;
+  background: rgba(5,31,32,0.3);
+}
+
+.check-num {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: rgba(142,182,155,0.1);
+  color: var(--c-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.78rem;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.check-item p { font-size: 0.9rem; color: var(--c-text-secondary); margin: 0; }
+
+@media (max-width: 768px) {
+  .wellness-hero { flex-direction: column; }
+}
